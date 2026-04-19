@@ -1,5 +1,7 @@
 # budget-cli
 
+![CLI banner](assets/banner.png)
+
 Local-first CLI budget tracker built with TypeScript.
 
 ## Install
