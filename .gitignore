@@ -1,0 +1,9 @@
+node_modules/
+dist/
+
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+.env
+.DS_Store
